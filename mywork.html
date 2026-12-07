@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Work | Zachary's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Work</h1>
+    <nav>
+      <a href="index.html">About Me</a>
+      <a href="mywork.html">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <p>Here are some projects I completed this semester in INFO 101.</p>
+
+    <section>
+      <h2>Generative Art</h2>
+      <p>This is my generative art project made with p5.js. I explored how code can be used to create visual art.</p>
+      <iframe class="art" src="https://editor.p5js.org/ztgelfma/full/nWPLf2q_i" title="My p5.js generative art" loading="lazy"></iframe>
+      <p><a href="https://editor.p5js.org/ztgelfma/sketches/nWPLf2q_i" target="_blank" rel="noopener">Open my generative art separately</a></p>
+    </section>
+
+    <section>
+      <h2>Strudel Song: My First Song</h2>
+      <p>I made this song using bass drum, snare, and hi-hat sounds. I tried repeating and changing the drum patterns to make a beat.</p>
+      <script src="https://unpkg.com/@strudel/embed@latest"></script>
+      <strudel-repl>
+        <!--
+        // My First Song
+        $: sound("<[bd ~ bd ~] [bd ~ [~ bd] ~]>")
+        $: sound("<[~ sd ~ sd] [~ sd ~ [sd [~ sd]]]>")
+        $: sound("<[hh!8] [hh!7 oh]>")
+        -->
+      </strudel-repl>
+      <p><a href="https://strudel.cc/" target="_blank" rel="noopener">Open Strudel separately</a> (the song code is shown below if you need to copy it into Strudel).</p>
+      <details>
+        <summary>View my original song code</summary>
+        <pre>// My First Song
+
+$: sound("&lt;[bd ~ bd ~] [bd ~ [~ bd] ~]&gt;")
+
+$: sound("&lt;[~ sd ~ sd] [~ sd ~ [sd [~ sd]]]&gt;")
+
+$: sound("&lt;[hh!8] [hh!7 oh]&gt;")</pre>
+      </details>
+    </section>
+
+    <section>
+      <h2>R Data Visualizations: Invincible</h2>
+      <p>I used R to look at episode ratings and episode descriptions from Invincible. These graphs show how charts can help explain different parts of a dataset.</p>
+
+      <figure>
+        <h3>Invincible Episodes Are Rated Highly</h3>
+        <img src="images/01_episode_ratings.png" alt="Histogram showing Invincible episode ratings clustered mostly between 8.0 and 9.0, with the tallest bar around 8.5.">
+        <figcaption>This histogram shows the distribution of episode ratings. Most episodes received ratings in the mid-to-high 8 range.</figcaption>
+      </figure>
+
+      <figure>
+        <h3>Invincible Ratings Stay High Across the Series</h3>
+        <img src="images/02_ratings_over_time.png" alt="Line graph showing 32 Invincible episode ratings over episode order. Ratings stay mostly between about 8 and 9.4.">
+        <figcaption>This line graph shows ratings across the episode order. The ratings change from episode to episode but stay fairly high throughout.</figcaption>
+      </figure>
+
+      <figure>
+        <h3>Mark Is Mentioned in the Most Episode Descriptions</h3>
+        <img src="images/03_summary_words.png" alt="Bar chart comparing character mentions in episode descriptions: Mark 27, Nolan 2, Debbie 6, and Eve 4.">
+        <figcaption>This bar chart compares how often four character names appear in the episode descriptions. Mark is mentioned much more often than the other names.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Reflection</h2>
+      <p>One connection between my projects is patterns. I used patterns to create visuals in p5.js and a beat in Strudel, and I looked for patterns in data with R. This semester showed me that coding can be used for creative projects as well as analyzing information.</p>
+    </section>
+
+    <p><a href="index.html">Back to About Me</a></p>
+  </main>
+
+  <footer>INFO 101 | Zachary's Portfolio</footer>
+</body>
+</html>
